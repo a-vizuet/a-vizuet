@@ -9,12 +9,12 @@ Full Stack Dev. Eloquent in JavaScript/TypeScript. I work comfortably with Elixi
 <!--START_SECTION:waka-->
 
 ```txt
-From: 05 November 2026 - To: 05 December 2026
+From: 06 November 2026 - To: 06 December 2026
 
-Markdown     59 hrs                ██████████████████████▒░░   89.70 %
-Other        5 hrs 54 mins         ██▒░░░░░░░░░░░░░░░░░░░░░░   08.98 %
-JSON         33 mins               ▒░░░░░░░░░░░░░░░░░░░░░░░░   00.84 %
-Text         11 mins               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.29 %
+Markdown     57 hrs 41 mins        ██████████████████████▒░░   89.51 %
+Other        5 hrs 53 mins         ██▒░░░░░░░░░░░░░░░░░░░░░░   09.14 %
+JSON         33 mins               ▒░░░░░░░░░░░░░░░░░░░░░░░░   00.86 %
+Text         11 mins               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.30 %
 TypeScript   4 mins                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.12 %
 ```
 
